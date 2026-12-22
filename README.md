@@ -170,7 +170,7 @@ A collection of SQL Server Integration Services projects and ETL development wor
 
 **Technologies:** SSIS | SQL Server
 
-<a href="https://github.com/jaygupta9584/SSIS_Packages">
+<a href="https://github.com/jaygupta9584/SSIS-Packages">
   <img src="https://img.shields.io/badge/Explore%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
